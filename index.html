@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h2>AI Assistan</h2>
+            </div>
+            <ul>
+                <li><a href="crops.html">Ekinlerin Bilgisi</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h1>AI'ya Sorun!</h1>
+            <p class="hero-description">Tarım, çiftçilik ve ekinler hakkında sorularınızı sorabilir, yapay zekanın yardımından faydalanabilirsiniz!</p>
+        </section>
+
+        <section class="chat-box-container">
+            <div class="chat-box">
+                <textarea id="userInput" placeholder="Sormaktan çekinmeyin..." rows="4"></textarea>
+                <button onclick="sendMessage()">Gönder</button>
+            </div>
+            <div id="response" class="response-box"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Tarım için teknolojiyi keşfedin | 2025 &copy; Oğulcan Gem Balıkesir Üniversitesi için</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
